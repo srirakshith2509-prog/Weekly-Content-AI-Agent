@@ -1,0 +1,9 @@
+WEEKLY CONTENT AI EXECUTION REPORT
+========================================
+Planner: Completed
+Researcher: Completed
+Writer: Completed
+Reviewer: Completed
+Model: gemini-3.5-flash-lite
+Research sources: 8
+Logged calls: 8
