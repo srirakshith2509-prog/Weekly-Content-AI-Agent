@@ -1,0 +1,18 @@
+
+NEXLEVR RELIABILITY ENGINEERING
+Project: Weekly Content AI Agent
+
+Total tests: 5
+Baseline failures: 5
+Fixed tests: 5
+Remaining failures: 0
+
+Long task words: 4500
+Long task chunks: 9
+
+Incomplete output rejected: True
+Complete output accepted: True
+
+Status: ALL LOCAL GUARDRAIL TESTS PASSED
+
+Important: These are local guardrail tests, not live Gemini end-to-end results.
